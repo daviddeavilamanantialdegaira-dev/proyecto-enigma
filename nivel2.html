@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Nivel 2 | Proyecto Enigma</title>
+
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: #000;
+      color: #fff;
+      font-family: Arial, sans-serif;
+      text-align: center;
+    }
+
+    .contenedor {
+      max-width: 800px;
+      margin: auto;
+      padding: 50px 20px;
+    }
+
+    .numero {
+      font-size: 5rem;
+      opacity: 0.15;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      letter-spacing: 6px;
+    }
+
+    p {
+      color: #bbb;
+      line-height: 1.8;
+    }
+
+    .cruz {
+      width: 420px;
+      max-width: 95%;
+      height: auto;
+      display: block;
+      margin: 35px auto;
+    }
+
+    .advertencia {
+      font-size: 0.85rem;
+      letter-spacing: 2px;
+      opacity: 0.5;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="contenedor">
+
+    <div class="numero">02</div>
+
+    <h1>SEGUNDO NIVEL</h1>
+
+    <p>
+      Felicidades, has descubierto la segunda pista.
+    </p>
+
+    <p>
+      Pero tal vez no basta con mirar.
+    </p>
+
+    <p>
+      Mira bien la imagen de cerca.
+    </p>
+
+    <!-- CRUZ CON BINARIO -->
+
+    <svg
+      class="cruz"
+      viewBox="0 0 500 650"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+
+      <!-- Cruz negra con borde blanco -->
+      <path
+        d="M190 40
+           H310
+           V240
+           H440
+           V360
+           H310
+           V610
+           H190
+           V360
+           H60
+           V240
+           H190
+           Z"
+        fill="black"
+        stroke="white"
+        stroke-width="5"
+      />
+
+      <!-- Binario superior -->
+      <text
+        x="250"
+        y="25"
+        text-anchor="middle"
+        fill="white"
+        font-size="6"
+        letter-spacing="1"
+      >
+        01000010 01010101 01010011 01000011 01000001
+      </text>
+
+      <!-- Binario inferior -->
+      <text
+        x="250"
+        y="635"
+        text-anchor="middle"
+        fill="white"
+        font-size="6"
+        letter-spacing="1"
+      >
+        01001101 01010101 01010011 01001001 01000011 01000001
+      </text>
+
+      <!-- Binario lado izquierdo -->
+      <text
+        x="45"
+        y="300"
+        text-anchor="middle"
+        fill="white"
+        font-size="5"
+        transform="rotate(-90 45 300)"
+      >
+        01000100 01001111 01001110 01000100 01000101
+      </text>
+
+      <!-- Binario lado derecho -->
+      <text
+        x="455"
+        y="300"
+        text-anchor="middle"
+        fill="white"
+        font-size="5"
+        transform="rotate(90 455 300)"
+      >
+        00100000 01001110 01000001 01000011 01000101
+      </text>
+
+    </svg>
+
+    <p class="advertencia">
+      OBSERVA CADA DETALLE.
+    </p>
+
+  </div>
+
+  <!--
+    PROYECTO ENIGMA
+
+    Gracias por jugar.
+    Si has llegado hasta aquí, significa que resolviste el reto por tu cuenta.
+    Por favor, no compartas esta información con otros participantes.
+    Cada persona merece descubrir las respuestas por sí misma.
+    Buena suerte en el siguiente nivel.
+
+    — D.D.A.9
+  -->
+
+</body>
+</html>
